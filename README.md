@@ -134,9 +134,3 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="BRMP" src="https://custom-icon-badges.demolab.com/badge/BRMP%C2%AE-025E8C.svg?logo=check-circle&logoColor=white"></a>
     <a href="#"><img alt="TestOut PC Pro" src="https://custom-icon-badges.demolab.com/badge/TestOut%20PC%20Pro-2E7D32.svg?logo=check-circle&logoColor=white"></a>
 </p>
-
-## Formatting
-
-Files are formatted with Prettier's defaults (`.prettierrc.json` is `{}`), the same as all of Jazz's repos. Run
-`npm ci` once per clone to turn on the pre-commit hook (Husky + lint-staged), which formats staged files.
-`package.json` holds dev tools only.
