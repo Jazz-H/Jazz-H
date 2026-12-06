@@ -14,8 +14,8 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
       <a href="https://jazzharris.com">
          <img alt="portfolio link" title="View My Portfolio" src="https://custom-icon-badges.demolab.com/badge/View%20My%20Portfolio-blue.svg?logo=browser&logoColor=fff"/></a> 
       <a href="https://jazzharrisstudio.com">
-         <img alt="Jazz Harris Studio link" title="Visit Jazz Harris Studio" src="https://img.shields.io/badge/Jazz%20Harris%20Studio-1F3A5F.svg?logo=googlechrome&logoColor=white"/></a> 
-     
+         <img alt="Jazz Harris Studio link" title="Visit Jazz Harris Studio" src="https://img.shields.io/badge/Jazz%20Harris%20Studio-1F3A5F.svg?logo=googlechrome&logoColor=white"/></a>
+
    </p>
 
 ---
@@ -44,7 +44,7 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="https://github.com/search?q=user%3AJazz-H+language%3Ahtml"><img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white"></a>
     <a href="https://github.com/search?q=user%3AJazz-H+language%3Acss"><img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white"></a>
     <a href="https://github.com/search?q=user%3AJazz-H+language%3Ascss"><img alt="Sass" src="https://img.shields.io/badge/Sass-CC6699.svg?logo=sass&logoColor=white"></a>
-    
+
 </p>
 
 ### 🤖 AI and automation
@@ -54,7 +54,7 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="Claude API" src="https://img.shields.io/badge/Claude%20API-D97757.svg?logo=anthropic&logoColor=white"></a>
     <a href="#"><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-74AA9C.svg?logo=openai&logoColor=white"></a>
     <a href="#"><img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-181717.svg?logo=githubcopilot&logoColor=white"></a>
-    
+
 </p>
 
 ### 🧰 Frameworks and libraries
@@ -66,7 +66,7 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D.svg?logo=node.js&logoColor=white"></a>
     <a href="#"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4.svg?logo=tailwindcss&logoColor=white"></a>
     <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458.svg?logo=pandas&logoColor=white"></a>
-    
+
 </p>
 
 ### 📊 Data and BI
@@ -76,7 +76,7 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627.svg?logo=tableau&logoColor=white"></a>
     <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00f.svg?logo=mysql&logoColor=white"></a>
     <a href="#"><img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28.svg?logo=firebase&logoColor=black"></a>
-   
+
 </p>
 
 ### 🗂️ Delivery and enterprise platforms
@@ -90,7 +90,7 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="Microsoft Azure" src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6.svg?logo=msazure&logoColor=white"></a>
     <a href="#"><img alt="Agile / Scrum" src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6DB33F.svg?logo=scrumalliance&logoColor=white"></a>
     <a href="#"><img alt="SharePoint" src="https://img.shields.io/badge/SharePoint-038387.svg?logo=microsoftsharepoint&logoColor=white"></a>
-    
+
 </p>
 
 ### 💻 Software and tools
@@ -116,12 +116,12 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
 
 ### 🚀 Selected projects
 
-| Project | What it is |
-| --- | --- |
-| **[Valora](https://getvalora.netlify.app)** | Personal budgeting web app — track spending, set goals, and see where your money actually goes, with an AI "next best money move" insight. React + TypeScript, in public beta. |
-| **[Clearcast](https://useclearcast.netlify.app/)** ([code](https://github.com/Jazz-H/WeatherApp)) | Production weather PWA that uses the Claude API for plain-English forecast recommendations, with schema-validated outputs, an LRU cache + daily call cap, and 38 unit tests + CI. |
-| **[LOFT Living — UX Redesign](https://jazzharris.com/loft-living)** | Self-initiated BA/UX case study of a 2.4-star property app (6,000+ reviews): root-caused the failures, sized the business impact, and rebuilt the core flows. Figma, Maze. |
-| **[Chat App](https://chatappdemo-e1b26.web.app)** ([code](https://github.com/Jazz-H/Chat-Application)) | Real-time messaging platform with channels, DMs, reactions, and typing indicators. React 18 + TypeScript on Firebase, with a Playwright regression suite. |
+| Project                                                                                                | What it is                                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[Valora](https://getvalora.netlify.app)**                                                            | Personal budgeting web app — track spending, set goals, and see where your money actually goes, with an AI "next best money move" insight. React + TypeScript, in public beta.    |
+| **[Clearcast](https://useclearcast.netlify.app/)** ([code](https://github.com/Jazz-H/WeatherApp))      | Production weather PWA that uses the Claude API for plain-English forecast recommendations, with schema-validated outputs, an LRU cache + daily call cap, and 38 unit tests + CI. |
+| **[LOFT Living — UX Redesign](https://jazzharris.com/loft-living)**                                    | Self-initiated BA/UX case study of a 2.4-star property app (6,000+ reviews): root-caused the failures, sized the business impact, and rebuilt the core flows. Figma, Maze.        |
+| **[Chat App](https://chatappdemo-e1b26.web.app)** ([code](https://github.com/Jazz-H/Chat-Application)) | Real-time messaging platform with channels, DMs, reactions, and typing indicators. React 18 + TypeScript on Firebase, with a Playwright regression suite.                         |
 
 ### 🎓 Education and certifications
 
@@ -134,3 +134,9 @@ Outside of work, I run **Jazz Harris Studio**, a freelance web design and develo
     <a href="#"><img alt="BRMP" src="https://custom-icon-badges.demolab.com/badge/BRMP%C2%AE-025E8C.svg?logo=check-circle&logoColor=white"></a>
     <a href="#"><img alt="TestOut PC Pro" src="https://custom-icon-badges.demolab.com/badge/TestOut%20PC%20Pro-2E7D32.svg?logo=check-circle&logoColor=white"></a>
 </p>
+
+## Formatting
+
+Files are formatted with Prettier's defaults (`.prettierrc.json` is `{}`), the same as all of Jazz's repos. Run
+`npm ci` once per clone to turn on the pre-commit hook (Husky + lint-staged), which formats staged files.
+`package.json` holds dev tools only.
